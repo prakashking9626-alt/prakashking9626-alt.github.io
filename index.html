@@ -2,107 +2,621 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Prakash R | Cyber Security Portfolio</title>
-<meta name="description" content="Prakash R - Cyber Security Student and Developer Portfolio">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#07111f;color:#e5f0ff;line-height:1.7}
-nav{position:sticky;top:0;background:#07111fee;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #163047;z-index:10}
-.logo{color:#38d9ff;font-weight:bold;font-size:22px}
-nav a{color:#c8d9e8;text-decoration:none;margin-left:18px;font-size:14px}
-nav a:hover{color:#38d9ff}
-section{padding:85px 10%;scroll-margin-top:65px}
-.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center}
-.tag{color:#38d9ff;letter-spacing:3px}
-h1{font-size:clamp(40px,7vw,70px);line-height:1.2;margin:15px 0}
-h1 span,h2 span{color:#38d9ff}
-h2{font-size:34px;margin-bottom:25px}
-p{color:#a9bdcf;margin:12px 0}
-.btn{display:inline-block;margin-top:25px;padding:12px 24px;background:#38d9ff;color:#07111f;border-radius:6px;text-decoration:none;font-weight:bold}
-.btn:hover{background:#fff}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.card{background:#0d1d30;border:1px solid #1b3a50;padding:25px;border-radius:12px;transition:.3s}
-.card:hover{transform:translateY(-5px);border-color:#38d9ff}
-.card h3{color:#38d9ff;margin-bottom:10px}
-.skills{display:flex;flex-wrap:wrap;gap:12px}
-.skills span{padding:10px 18px;border:1px solid #246078;border-radius:25px;color:#38d9ff;background:#0d1d30}
-footer{text-align:center;padding:30px;border-top:1px solid #163047;color:#8ba4b9}
-a{color:#38d9ff}
-@media(max-width:600px){
-nav{padding:14px 5%;flex-wrap:wrap;gap:10px}
-nav a{margin-left:8px;font-size:12px}
-section{padding:65px 7%}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prakash R — Cyber Security Student | Exploring Digital Defense, Secure Systems and Technology.">
+  <meta name="theme-color" content="#08090d">
+  <title>Prakash R | Cybersecurity Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #08090d;
+      --surface: #101116;
+      --surface2: #15161d;
+      --text: #f5f5f7;
+      --muted: #a2a3ad;
+      --red: #ff4545;
+      --line: rgba(255,255,255,.09);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 88%);
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8,9,13,.88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .logo span {
+      color: var(--red);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--red);
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      isolation: isolate;
+      background:
+        linear-gradient(90deg, rgba(5,6,10,.96), rgba(5,6,10,.72)),
+        linear-gradient(rgba(5,6,10,.25), rgba(5,6,10,.65)),
+        url('./cyber-red-bg.webp.avif') center/cover no-repeat;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-content {
+      padding: 100px 0;
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      color: var(--red);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .hero h1 {
+      font-size: clamp(44px, 8vw, 82px);
+      line-height: 1.08;
+      letter-spacing: -3px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: var(--red);
+    }
+
+    .hero-description {
+      color: #c3c3cb;
+      max-width: 620px;
+      font-size: 17px;
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 24px;
+      background: var(--red);
+      color: white;
+      font-weight: 700;
+      border-radius: 5px;
+      transition: .3s;
+      margin: 5px 10px 5px 0;
+    }
+
+    .button:hover {
+      background: #d92e2e;
+      transform: translateY(-3px);
+    }
+
+    .button-outline {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,.3);
+    }
+
+    .button-outline:hover {
+      border-color: var(--red);
+      background: transparent;
+    }
+
+    /* COMMON SECTIONS */
+    section {
+      padding: 100px 0;
+      scroll-margin-top: 75px;
+    }
+
+    .section-label {
+      color: var(--red);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(30px, 5vw, 44px);
+      letter-spacing: -1.5px;
+      margin-bottom: 18px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 650px;
+      margin-bottom: 42px;
+    }
+
+    /* ABOUT */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .about-text {
+      color: var(--muted);
+      margin-bottom: 17px;
+    }
+
+    .about-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--red);
+      padding: 28px;
+      border-radius: 8px;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+
+    .info-row:last-child {
+      border: 0;
+    }
+
+    .info-row span:first-child {
+      color: var(--muted);
+    }
+
+    .info-row span:last-child {
+      text-align: right;
+      font-weight: 600;
+    }
+
+    /* SKILLS */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 17px;
+    }
+
+    .skill-card, .project-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 25px;
+      border-radius: 8px;
+      transition: .3s;
+    }
+
+    .skill-card:hover, .project-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(255,69,69,.55);
+    }
+
+    .skill-card h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .skill-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .skill-number {
+      color: var(--red);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+
+    /* PROJECTS */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .project-top {
+      color: var(--red);
+      font-size: 12px;
+      letter-spacing: 2px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .project-card h3 {
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+
+    .project-link {
+      color: var(--red);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    /* EDUCATION */
+    .education-card {
+      padding: 28px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      border-left: 3px solid var(--red);
+    }
+
+    .education-card h3 {
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    .education-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .education-card .year {
+      color: var(--red);
+      font-weight: 700;
+      margin-top: 15px;
+    }
+
+    /* CONTACT */
+    .contact-box {
+      text-align: center;
+      padding: 65px 25px;
+      background: linear-gradient(135deg, #171016, #101116);
+      border: 1px solid rgba(255,69,69,.25);
+      border-radius: 10px;
+    }
+
+    .contact-box .section-intro {
+      margin: 0 auto 28px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 25px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* ANIMATION */
+    .hero-content, .section-content {
+      animation: fadeUp .8s ease both;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* MOBILE */
+    @media (max-width: 760px) {
+      .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+      }
+
+      .nav-links a {
+        font-size: 12px;
+      }
+
+      .logo {
+        font-size: 18px;
+      }
+
+      .about-grid, .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero {
+        min-height: 78vh;
+        background-position: center;
+      }
+
+      .hero h1 {
+        letter-spacing: -2px;
+      }
+
+      section {
+        padding: 75px 0;
+      }
+    }
+
+    @media (max-width: 430px) {
+      nav {
+        align-items: flex-start;
+        padding: 15px 0;
+      }
+
+      .nav-links {
+        max-width: 210px;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<nav>
-<div class="logo">PRAKASH<span> R.</span></div>
-<div>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</div>
-</nav>
 
-<section class="hero" id="home">
-<p class="tag">CYBER SECURITY PORTFOLIO</p>
-<h1>Hi, I'm <span>Prakash R</span></h1>
-<h2>Cyber Security Student</h2>
-<p>B.E. Computer Science and Engineering (Cyber Security)<br>
-Interested in Cyber Security, Digital Forensics and Cybercrime Investigation.</p>
-<a class="btn" href="#projects">Explore My Projects</a>
-</section>
+  <header>
+    <nav class="container">
+      <a class="logo" href="#home">PRAKASH<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<section id="about">
-<h2>About <span>Me</span></h2>
-<p>I am a B.E. Computer Science and Engineering student specializing in Cyber Security at EASA College of Engineering and Technology, Coimbatore.</p>
-<p>I am building my knowledge through hands-on projects and continuous learning. My career goal is to contribute to cybercrime investigation and digital security.</p>
-<div class="cards">
-<div class="card"><h3>Education</h3><p>B.E. CSE (Cyber Security)</p><p>EASA College of Engineering and Technology</p></div>
-<div class="card"><h3>Academic Performance</h3><p>CGPA: 7.68</p><p>12th: 480 Marks</p></div>
-</div>
-</section>
+  <main>
 
-<section id="skills">
-<h2>My <span>Skills</span></h2>
-<div class="skills">
-<span>Python Basics</span><span>HTML</span><span>CSS</span>
-<span>Git & GitHub</span><span>Windows</span>
-<span>AI Tools</span><span>Cyber Security Fundamentals</span>
-</div>
-</section>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <p class="eyebrow">Cyber Security Student · Aspiring Professional</p>
+          <h1>Prakash R.<br><span>Beyond the Digital Threat.</span></h1>
+          <p class="hero-description">
+            Exploring the intersection of technology and digital security.
+            Learning to identify vulnerabilities, understand threats, and build
+            a safer digital environment — one step at a time.
+          </p>
+          <a href="#projects" class="button">Explore My Work ↗</a>
+          <a href="#contact" class="button button-outline">Get In Touch</a>
+        </div>
+      </div>
+    </section>
 
-<section id="projects">
-<h2>My <span>Projects</span></h2>
-<div class="cards">
-<div class="card">
-<h3>Password Strength Checker</h3>
-<p>Python and Tkinter application that evaluates password strength using entropy and password search-space concepts.</p>
-<a href="https://github.com/prakashking9626-alt" target="_blank">View on GitHub →</a>
-</div>
-<div class="card">
-<h3>Phishing Email Analyzer</h3>
-<p>A Flask-based project that analyzes email-related indicators to help identify potential phishing threats.</p>
-<a href="https://github.com/prakashking9626-alt" target="_blank">View on GitHub →</a>
-</div>
-</div>
-</section>
+    <section id="about">
+      <div class="container section-content">
+        <div class="about-grid">
+          <div>
+            <p class="section-label">01 / About Me</p>
+            <h2 class="section-title">Curiosity Drives.<br>Security Inspires.</h2>
+            <p class="about-text">
+              I am a Computer Science and Engineering student specialising in
+              Cyber Security, with a growing interest in digital protection,
+              secure systems, and cyber threat awareness.
+            </p>
+            <p class="about-text">
+              My approach is simple: stay curious, keep learning, and turn
+              every technical challenge into an opportunity to improve.
+              I enjoy building practical projects and exploring how technology
+              can be used responsibly to strengthen digital security.
+            </p>
+            <p class="about-text">
+              My long-term ambition is to contribute to cybersecurity and
+              cybercrime investigation through continuous learning and
+              hands-on experience.
+            </p>
+          </div>
 
-<section id="contact">
-<h2>Let's <span>Connect</span></h2>
-<p>Interested in Cyber Security, learning opportunities and collaboration.</p>
-<a class="btn" href="https://github.com/prakashking9626-alt" target="_blank">GitHub Profile</a>
-</section>
+          <div class="about-card">
+            <div class="info-row"><span>Name</span><span>Prakash R.</span></div>
+            <div class="info-row"><span>Degree</span><span>B.E. CSE</span></div>
+            <div class="info-row"><span>Specialisation</span><span>Cyber Security</span></div>
+            <div class="info-row"><span>College</span><span>EASA College</span></div>
+            <div class="info-row"><span>CGPA</span><span>7.68</span></div>
+            <div class="info-row"><span>Current Focus</span><span>Cybersecurity</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<footer>
-<p>© 2026 Prakash R. | Cyber Security Portfolio</p>
-<p>Built with passion for Cyber Security.</p>
-</footer>
+    <section id="skills">
+      <div class="container section-content">
+        <p class="section-label">02 / Technical Toolkit</p>
+        <h2 class="section-title">Skills in Progress.</h2>
+        <p class="section-intro">
+          Building a strong technical foundation through learning,
+          experimentation, and practical implementation.
+        </p>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-number">01</div>
+            <h3>Python</h3>
+            <p>Fundamentals and beginner-level programming.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-number">02</div>
+            <h3>HTML & CSS</h3>
+            <p>Building and styling responsive web interfaces.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-number">03</div>
+            <h3>Cybersecurity</h3>
+            <p>Security fundamentals and threat awareness.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-number">04</div>
+            <h3>Git & GitHub</h3>
+            <p>Version control and project collaboration basics.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-number">05</div>
+            <h3>Windows</h3>
+            <p>Operating system usage and basic environment setup.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-number">06</div>
+            <h3>AI Tools</h3>
+            <p>Using AI tools to support research, learning, and development.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container section-content">
+        <p class="section-label">03 / Selected Work</p>
+        <h2 class="section-title">Ideas Into Implementation.</h2>
+        <p class="section-intro">
+          Practical projects that reflect my interest in cybersecurity,
+          problem-solving, and learning through development.
+        </p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">PROJECT 01 · PYTHON</div>
+            <h3>Password Strength Checker</h3>
+            <p>
+              A Python-based application that evaluates password strength
+              using entropy and search-space analysis, helping users
+              understand the importance of stronger passwords.
+            </p>
+            <a class="project-link" href="https://github.com/prakashking9626-alt" target="_blank" rel="noopener noreferrer">Explore on GitHub ↗</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">PROJECT 02 · FLASK</div>
+            <h3>Phishing Email Analyzer</h3>
+            <p>
+              A web-based phishing awareness project built with Flask
+              and JavaScript to analyse email-related indicators
+              and help users recognise suspicious messages.
+            </p>
+            <a class="project-link" href="https://github.com/prakashking9626-alt" target="_blank" rel="noopener noreferrer">Explore on GitHub ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container section-content">
+        <p class="section-label">04 / Education</p>
+        <h2 class="section-title">Academic Foundation.</h2>
+
+        <div class="education-card">
+          <p class="year">2025 — Present</p>
+          <h3>B.E. Computer Science and Engineering</h3>
+          <p>Specialisation: Cyber Security</p>
+          <p>EASA College of Engineering and Technology, Coimbatore</p>
+          <p class="year">Current CGPA: 7.68</p>
+        </div>
+
+        <div style="height:18px"></div>
+
+        <div class="education-card">
+          <p class="year">Higher Secondary Education</p>
+          <h3>Gokulam Matric Higher Secondary School</h3>
+          <p>12th Standard — 480 Marks</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container section-content">
+        <div class="contact-box">
+          <p class="section-label">05 / Contact</p>
+          <h2 class="section-title">Let's Connect & Build.</h2>
+          <p class="section-intro">
+            Open to learning opportunities, cybersecurity discussions,
+            project collaborations, and meaningful connections.
+          </p>
+          <a class="button" href="https://github.com/prakashking9626-alt" target="_blank" rel="noopener noreferrer">Visit My GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Prakash R. Built with curiosity and a commitment to continuous learning.</p>
+    </div>
+  </footer>
+
 </body>
 </html>
-
